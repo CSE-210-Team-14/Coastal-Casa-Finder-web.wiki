@@ -1,4 +1,29 @@
 ADR
+
+***
+Context:
+Implementation of beautiful, intuitive and minimalistic websites is tricky, icon design is either costly or takes time.
+
+Decision:
+Use influence and icons from Google's material design and React icons. 
+
+Reasoning:
+Instead of designing our icons ourselves, which takes time and effort as well as some design software knowledge which none of us had in the team, we use React icons and Google's material design for clean and minimalistic implementations. They can be simply imported in the react header and are very easy to access.
+
+***
+Context:
+CSS styles can be tricky to implement from scratch and responsive web-development is absolutely necessary, but very time consuming. 
+
+Decision:
+Instead of implementing css classes ourselves, for the styles that are re-used in different places, we decided to use https://tailwindcss.com/ in our application.
+
+Reasoning:
+There were different factors that led us to choose tailwindcss:
+
+Flexibility: There is a large library of pre defined, responsive css classes available that you can call at your convenience just like any other defined css class.
+
+Ease-of-use: Tailwind is easy to use and easy to install, the setup took around 10 minutes. 
+
 ***
 Context:
 We have several options available, including Angular, Vue, and React.
