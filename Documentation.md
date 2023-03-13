@@ -10,18 +10,18 @@ We divide our implementation in Containers and Components. Containers are separa
 This view can both display the sign up and the sign in view, since they only differ for the password repeat field. We decided for this to not implement duplicated code.
 
 ## Landlord Overview
-`listings.jsx` contains the overall view of the landlord including current listings and applications
-`listing.jsx` contains the component for a single listing
-`application.jsx` contains the component for a single application
+`listings.jsx` contains the overall view of the landlord including current listings and applications.
+`listing.jsx` contains the component for a single listing.
+`application.jsx` contains the component for a single application.
 
 ## Landlord Listings Detail View
-`listingInfo.jsx` contains the HTML and details for a single listing, it is connected to `listing.jsx`
-`applicationInfo.jsx` contains the HTML and details for a single listing, it is connected to `application.jsx`
+`listingInfo.jsx` contains the HTML and details for a single listing, it is connected to `listing.jsx`.
+`applicationInfo.jsx` contains the HTML and details for a single listing, it is connected to `application.jsx`.
 
 ## User Overview
-`userView.jsx` contains the overall view of the user including current listings and a pane for additional details
-`userListing.jsx` contains the component for a single listing
-`UserListingIndividual.jsx` contains the HTML and the details for a single listing, connected to `userListing.jsx`
+`userView.jsx` contains the overall view of the user including current listings and a pane for additional details.
+`userListing.jsx` contains the component for a single listing.
+`UserListingIndividual.jsx` contains the HTML and the details for a single listing, connected to `userListing.jsx`.
 
 # Components:
 ## Listings View
