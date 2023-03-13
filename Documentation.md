@@ -21,3 +21,6 @@ This view can both display the sign up and the sign in view, since they only dif
 
 ## Header/Search Bar View
 `Header.tsx` contains the HTML and state variables for the header including the search bar. It is called from the main `App.js`.
+
+# CSS config:
+` tailwind.confic.js` sets which modules can use the tailwind.css definitions.
