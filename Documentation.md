@@ -7,10 +7,17 @@ We divide our implementation in Containers and Components. Containers are separa
 `SignUpForm.js` mostly contains the HTML for the sign up view.
 `setupTests.test.js` unit tests the password check functions.
 This view can both display the sign up and the sign in view, since they only differ for the password repeat field. We decided for this to not implement duplicated code.
+
 ## Landlord Overview
+
 ## Landlord Listings Detail View
 
 # Components:
 ## Listings View
+`InfoCard.tsx` contains the logic for a single cell in the listings table, which is set up in `App.js`.
+
 ## Listings Details View
+`DetailCard.tsx` contains the HTML for the details listings view which is called from the main `App.js`.
+
 ## Header/Search Bar View
+`Header.tsx` contains the HTML and state variables for the header including the search bar. It is called from the main `App.js`.
