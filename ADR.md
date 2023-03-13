@@ -44,6 +44,17 @@ Component-Based Architecture: React's component-based architecture allows for mo
 
 Flexibility: React can be used with a wide range of technologies and platforms, making it a flexible choice for development. It can also be used for both web and mobile application development.
 ***
+
+Context:
+Decision for Typescript or Javascript, because these can both be used in React development.
+
+Decision:
+We decided to not restrict ourselves to one or the other, but let the decision up to the individual development
+
+Reasoning:
+Due to the minimal amount of time (four 1-week long sprints) and the small scope of the project, we decided not to put an extra burden on developers to enforce typescript (which has some advantages due to being typed like optional static typing or type Inference, which gives some of the benefits of types, without actually using them) so that we can use more time to develop features.
+
+*** 
 Context:
 We are a team of developers working on a new web application and need to decide on a design and prototyping tool to use. We have several options available, including Sketch, Adobe XD, and Figma.
 
